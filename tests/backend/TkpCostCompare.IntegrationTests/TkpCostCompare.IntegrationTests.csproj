@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\src\backend\TkpCostCompare.Api\TkpCostCompare.Api.csproj" />
+    <ProjectReference Include="..\..\..\src\backend\TkpCostCompare.Infrastructure\TkpCostCompare.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\TkpCostCompare.Domain\TkpCostCompare.Domain.csproj" />
+    <ProjectReference Include="..\TkpCostCompare.Contracts\TkpCostCompare.Contracts.csproj" />
+    <ProjectReference Include="..\TkpCostCompare.Shared\TkpCostCompare.Shared.csproj" />
+  </ItemGroup>
+</Project>

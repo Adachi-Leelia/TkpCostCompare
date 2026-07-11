@@ -1,0 +1,6 @@
+{
+  "name": "tkp-cost-compare-android",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Android distribution workspace. Native wrapper technology is intentionally undecided."
+}
