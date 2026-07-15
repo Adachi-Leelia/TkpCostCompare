@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="..\TkpCostCompare.Application\TkpCostCompare.Application.csproj" />
+    <ProjectReference Include="..\TkpCostCompare.Contracts\TkpCostCompare.Contracts.csproj" />
+    <ProjectReference Include="..\TkpCostCompare.Infrastructure\TkpCostCompare.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
