@@ -2,6 +2,9 @@
   "name": "tkp-cost-compare-angular-app",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=22.22.3 <23"
+  },
   "scripts": {
     "start": "ng serve",
     "build": "ng build",

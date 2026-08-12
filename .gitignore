@@ -315,6 +315,22 @@ FakesAssemblies/
 .ntvs_analysis.dat
 node_modules/
 
+# Angular generated files
+**/dist/
+**/.angular/
+
+# Android and Gradle local/generated files
+**/.gradle/
+**/.idea/
+**/.cxx/
+**/captures/
+**/local.properties
+**/key.properties
+
+# Android signing material must remain outside the repository
+*.jks
+*.keystore
+
 # Visual Studio 6 build log
 *.plg
 
